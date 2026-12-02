@@ -1,0 +1,14 @@
+{
+  "scale_factor_cm_per_unit": 3.9803460240364075,
+  "disagreement_pct": 0.150192837078696,
+  "method": "monocular_metric_depth",
+  "model": "apple/DepthPro-hf",
+  "per_image_cm_per_unit": [
+    3.310680389404297,
+    4.7063469886779785,
+    3.6544352769851685,
+    4.943813383579254,
+    3.9803460240364075
+  ],
+  "num_images_used": 5
+}

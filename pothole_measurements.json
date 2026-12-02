@@ -1,0 +1,32 @@
+[
+  {
+    "cluster_label": "",
+    "length_cm": 35.70747763852802,
+    "length_range_cm": [
+      30.351355992748815,
+      41.063599284307216
+    ],
+    "width_cm": 27.611028416761172,
+    "width_range_cm": [
+      23.469374154246996,
+      31.752682679275345
+    ],
+    "area_cm2": 608.4560077764836,
+    "noise_sigma_cm": 0.7194156646728516,
+    "detection_threshold_cm": 0.0,
+    "method": "single_photo",
+    "warnings": [
+      "depth is the citizen's class 'medium', not a measurement"
+    ],
+    "depth_cm": 5.0,
+    "depth_max_cm": 5.0,
+    "depth_range_cm": [
+      2.5,
+      7.5
+    ],
+    "depth_max_range_cm": [
+      2.5,
+      7.5
+    ]
+  }
+]
